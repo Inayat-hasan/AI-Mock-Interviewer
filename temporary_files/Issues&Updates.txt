@@ -1,0 +1,3 @@
+Issues : 
+1. Header is  not fixed.
+2. sometimes it is directly showing the interview ui instead of instructions and loading, Also interview is not getting started : no duration is shown in header it is 00:00, also no request goes to backend. 

@@ -1,0 +1,37 @@
+interview = {
+    userId: "string",
+    status : "incomplete" or 'complete',
+    interviewDuration : '30 minutes',
+    interviewDurationCompleted : "10:50" // only when interview status is incomplete.
+    interviewDetails : {
+        company : "str", // company user is targeting.
+        role: "string",
+        description : "str",
+        difficulty : "str" // chosen by user for the interview
+    }
+    transcripts : [
+        {
+            role: "user",
+            content: '...'
+        },
+        {
+            role: "assistant",
+            content: '...'
+        }
+    ],
+    createdAt : serverTimeStamp() // only stored when user really goes to the main interview page, does not get stored when user just leaves clicking the start interview btn which is on set up interview page.
+    analysis : { // only when interview status is complete
+        mock_score : num out of 100,
+        feedback : "str",
+        clarity : "str",
+        content_accuracy : "str",
+        soft_skills : ["str", "str"],
+        strengths : ["str", "str"],
+        weaknesses : ["str", "str"],
+        role_fit : {
+            level : "str", // easy, medium, hard
+            role_fit_score : num out of 100,
+            reason : 'str'
+        }
+    }
+}
